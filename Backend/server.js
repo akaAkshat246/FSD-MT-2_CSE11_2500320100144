@@ -19,3 +19,5 @@ app.use("/api/rooms", require("./routes/roomRoutes"));
 app.get("/", (req, res) => {
     res.send("Hotel Room Booking System Running");
 });
+app.use("/api/customers", require("./routes/customerRoutes"));
+app.use("/api/bookings", require("./routes/bookingRoutes"));
